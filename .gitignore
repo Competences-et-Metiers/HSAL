@@ -1,0 +1,13 @@
+.env
+.totp_secret.enc
+totp_secret.enc
+.obsidian
+__pycache__
+venv
+hubspot_log.txt
+open_log_temp.bat
+tray_debug.txt
+RECOVERY.txt
+build/
+dist/
+dist_installer/
