@@ -64,3 +64,11 @@ Notes:
 - The tray icon opens a live log terminal on double-click.
 - Closing the log terminal does not stop the tray app; only the tray Quit menu exits it.
 - If you launch with `python hubspot_tray.py`, closing that console will terminate the tray.
+
+## One-click install
+
+You can run the installer to create the venv, install dependencies, optionally generate the TOTP secret, enable startup, and start the tray app:
+
+```
+install.bat
+```

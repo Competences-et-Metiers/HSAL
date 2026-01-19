@@ -121,5 +121,18 @@ Notes :
 - Fermer la fenêtre de logs ne stoppe pas le programme (seul "Quitter" dans le tray l'arrête).
 - Si vous lancez `python hubspot_tray.py`, fermer la console arrête l'app.
 
+## Installation en un clic
+
+Le script `install.bat` automatise :
+- la création du venv,
+- l'installation des dépendances,
+- la génération optionnelle du secret TOTP,
+- l'activation optionnelle du démarrage,
+- le lancement optionnel du tray.
+
+```
+install.bat
+```
+
 Le raccourci créé dans Startup pointera vers le bon emplacement automatiquement, peu importe où le dossier est placé.
 
