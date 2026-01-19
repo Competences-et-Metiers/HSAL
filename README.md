@@ -28,3 +28,39 @@ python hubspot_login.py
 python totp_generator.py
 python encrypt_secret.py
 ```
+
+## Portable setup (new machine with Python installed)
+
+Recommended workflow:
+
+1. Copy this entire folder to the new machine.
+2. Create a virtual environment and install dependencies:
+
+```
+py -3 -m venv .venv
+.\.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+3. (Optional) regenerate the encrypted TOTP secret on that machine:
+
+```
+python encrypt_secret.py
+```
+
+4. Start the tray app (no console window):
+
+```
+pythonw hubspot_tray.py
+```
+
+5. Enable Windows startup (creates a Startup shortcut):
+
+```
+setup_startup.bat
+```
+
+Notes:
+- The tray icon opens a live log terminal on double-click.
+- Closing the log terminal does not stop the tray app; only the tray Quit menu exits it.
+- If you launch with `python hubspot_tray.py`, closing that console will terminate the tray.

@@ -92,5 +92,34 @@ Les scripts utilisent des chemins relatifs au fichier script lui-même :
 3. **Configurez les variables d'environnement** ou le fichier `.env`
 4. **Installez les dépendances Python** : `pip install -r requirements.txt`
 
+## Mise en place sur une nouvelle machine (Python installé)
+
+Procédure recommandée :
+
+1. Copiez tout le dossier sur la nouvelle machine.
+2. Créez un environnement virtuel et installez les dépendances :
+   ```
+   py -3 -m venv .venv
+   .\.venv\Scripts\activate
+   python -m pip install -r requirements.txt
+   ```
+3. (Optionnel) Regénérez le secret TOTP chiffré sur cette machine :
+   ```
+   python encrypt_secret.py
+   ```
+4. Lancez l'icône tray sans console :
+   ```
+   pythonw hubspot_tray.py
+   ```
+5. Activez le démarrage automatique :
+   ```
+   setup_startup.bat
+   ```
+
+Notes :
+- Double-cliquez sur l'icône tray pour ouvrir le terminal de logs.
+- Fermer la fenêtre de logs ne stoppe pas le programme (seul "Quitter" dans le tray l'arrête).
+- Si vous lancez `python hubspot_tray.py`, fermer la console arrête l'app.
+
 Le raccourci créé dans Startup pointera vers le bon emplacement automatiquement, peu importe où le dossier est placé.
 
